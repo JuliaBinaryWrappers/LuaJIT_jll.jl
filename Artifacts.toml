@@ -1,0 +1,94 @@
+[[LuaJIT]]
+arch = "aarch64"
+git-tree-sha1 = "d34abfea0a66fd736adcfce12360358381c1a8e7"
+os = "macos"
+
+    [[LuaJIT.download]]
+    sha256 = "ff0415e48d10729961e316bb77eb3183eda7e56d73dc8bfe22777cfd61102c1c"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.aarch64-apple-darwin.tar.gz"
+[[LuaJIT]]
+arch = "aarch64"
+git-tree-sha1 = "1aaa34df00b2e167263852df91c32d393bfa4e5d"
+libc = "glibc"
+os = "linux"
+
+    [[LuaJIT.download]]
+    sha256 = "2ad47f616cbc7616d4c643d077720a358986ff2abb91985a2a10258f65a72c1c"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.aarch64-linux-gnu.tar.gz"
+[[LuaJIT]]
+arch = "aarch64"
+git-tree-sha1 = "4435dfedcf98bc29d8db26ad1901d418939f5ae8"
+libc = "musl"
+os = "linux"
+
+    [[LuaJIT.download]]
+    sha256 = "1f817715c2b589dff5e8690de7de9652f9a3ba0768ed2ce9ae0f5004fd371a33"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.aarch64-linux-musl.tar.gz"
+[[LuaJIT]]
+arch = "aarch64"
+git-tree-sha1 = "894daf638349926c538ec796de416198db5e25a2"
+os = "freebsd"
+
+    [[LuaJIT.download]]
+    sha256 = "1ead4968bf0877821f4bccbe728dab92aa0a4f7e61b230cdf0e0a0f00454cb0e"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.aarch64-unknown-freebsd.tar.gz"
+[[LuaJIT]]
+arch = "i686"
+git-tree-sha1 = "bb44fef8cdbfc1631c0bfed4e2628e90d19c3863"
+libc = "glibc"
+os = "linux"
+
+    [[LuaJIT.download]]
+    sha256 = "280c85e969cb4877adec764fa699438c53d1269e12400e3032b7d37087b88632"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.i686-linux-gnu.tar.gz"
+[[LuaJIT]]
+arch = "i686"
+git-tree-sha1 = "fbe8b97e26539c54cf2532b00a15a9ba93c171d3"
+libc = "musl"
+os = "linux"
+
+    [[LuaJIT.download]]
+    sha256 = "10da9076c8a4de4f2694e63faedeef4690d02352e020100050e981cea87ed4ab"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.i686-linux-musl.tar.gz"
+[[LuaJIT]]
+arch = "x86_64"
+git-tree-sha1 = "535645bafd1659953c4ba2caa0dbd20f6d8f6eec"
+os = "macos"
+
+    [[LuaJIT.download]]
+    sha256 = "e29966cda789e129f6e20821b81c029c24380a99c9e9a7b35c95ba7f6561569a"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.x86_64-apple-darwin.tar.gz"
+[[LuaJIT]]
+arch = "x86_64"
+git-tree-sha1 = "dc733d5f0e33e394f59bc16d295c415f2c1355ce"
+libc = "glibc"
+os = "linux"
+
+    [[LuaJIT.download]]
+    sha256 = "37b3fd4151ddd5c9b8ade288f9705e5c8385e285f8bd21ecec5a8e0545459f09"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.x86_64-linux-gnu.tar.gz"
+[[LuaJIT]]
+arch = "x86_64"
+git-tree-sha1 = "aff7b953012d0c5f8cba1b358f51f264bb6d0852"
+libc = "musl"
+os = "linux"
+
+    [[LuaJIT.download]]
+    sha256 = "03e634f288e1fc80524a26cdb08a928ce12137139d0b0d743bab602eaa3a0a80"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.x86_64-linux-musl.tar.gz"
+[[LuaJIT]]
+arch = "x86_64"
+git-tree-sha1 = "869bc648a3c19c819ccfaff57222a389c0263321"
+os = "freebsd"
+
+    [[LuaJIT.download]]
+    sha256 = "37216815b406891dada69e37681572f3c44371bf40bc41d4b0a5ca26e751c9cd"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.x86_64-unknown-freebsd.tar.gz"
+[[LuaJIT]]
+arch = "x86_64"
+git-tree-sha1 = "9ad216edc20b64578db7e235d8b4adb000012b44"
+os = "windows"
+
+    [[LuaJIT.download]]
+    sha256 = "0cf38e69a650f040190133114467912825aeb5481a8fab008c3bd1114fd9cd1d"
+    url = "https://github.com/JuliaBinaryWrappers/LuaJIT_jll.jl/releases/download/LuaJIT-v2.1.20260330+0/LuaJIT.v2.1.20260330.x86_64-w64-mingw32.tar.gz"
